@@ -1,0 +1,22 @@
+game:GetService("TextChatService").TextChannels.RBXGeneral:SendAsync("-gh 14157137406, 95290698984301, 84451219120140, 72292903231768, 108186273151388, 139904067056008, 5316479641, 5316549755, 5699795428, 5316539421, 147180077")
+task.wait(15)
+
+-- pd --
+
+game:GetService("TextChatService").TextChannels.RBXGeneral:SendAsync("-pd")
+task.wait(18)
+
+-- star glitcher reanimate --
+
+loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Star-glitcher-by-Black-Hat-63129"))()
+task.wait(10)
+
+-- keyboard --
+
+loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Virtual-Keyboard-31295"))()
+task.wait(10)
+
+-- custom controls --
+
+loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Custom-controls-215266"))()
+task.wait(0.1)
